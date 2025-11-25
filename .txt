@@ -1,0 +1,6 @@
+JVM = Java Virtual machine and it is a library of the jre which responsible for the code running.
+JRE = Java Runtime Environment 
+
+user writes the java code then it is compiled by the java compiler into the byte code because jvm understands the byte code only and then it runs on the jvm in our os.
+
+JAVA IS => WRITE ONCE USE ANY WHERE
